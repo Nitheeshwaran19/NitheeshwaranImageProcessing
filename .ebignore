@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+12.2.3
+.git/
+.vscode/
+.env
+*.log

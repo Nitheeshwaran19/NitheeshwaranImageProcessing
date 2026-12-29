@@ -1,0 +1,22 @@
+
+# Elastic Beanstalk Files
+.elasticbeanstalk/*
+!.elasticbeanstalk/*.cfg.yml
+!.elasticbeanstalk/*.global.yml
+
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Local files
+.DS_Store
+12.2.3
+*.log
+
+# Elastic Beanstalk local configuration
+.elasticbeanstalk/
